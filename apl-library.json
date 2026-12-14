@@ -1,0 +1,20 @@
+{
+  "name": "apron_auth",
+  "package": "apron-auth",
+  "version": "1.0.0",
+  "title": "مكتبة apron_auth للغة APL",
+  "description": "مكتبة apron_auth للغة APL. كلمات عربية للغة APL تلف حزمة apron_auth.",
+  "entry": "apron_auth_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "apron-auth"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "apron_auth"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-apron_auth"
+}
